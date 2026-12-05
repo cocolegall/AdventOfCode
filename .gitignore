@@ -199,6 +199,9 @@ Icon?
 # dotnet stuff
 project.lock.json
 
+# Rust build output (including nested Cargo projects)
+**/target/
+
 # VS 2015+
 *.vc.vc.opendb
 *.vc.db
